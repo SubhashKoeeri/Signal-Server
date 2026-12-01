@@ -1,14 +1,10 @@
-const express = require('express')
-const app = express()
-‎const server = require('http').createServer(app);
-‎const io = require('socket.io')(server);
-‎const PORT = process.env.PORT || 3000;
-‎io.on('connection', (socket) => {
-‎console.log('User connected: ' + socket.id);
-‎socket.on('disconnect', () => {
-‎console.log('User disconnected');
-‎});
-‎});
-‎server.listen(PORT, () => {
-‎console.log(Server is running on port ${PORT});
+const express = require('e​const http = require('http');
+​const server = http.createServer((req, res) => {
+res.statusCode = 200;
+res.setHeader('Content-Type', 'text/plain');
+res.end('Hello World\n');
+});
+​server.listen(3000, '0.0.0.0', () => {
+console.log('Server running');
+}); ${PORT});
 ‎});
